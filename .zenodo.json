@@ -1,0 +1,35 @@
+{
+  "title": "RASPA3 Porosity Analyser for Mercury",
+  "upload_type": "software",
+  "description": "Python tool for Mercury (CCDC) that compares the measured and simulated porosity of porous materials (MOFs, ZIFs, COFs): RASPA3 GCMC adsorption simulations, BET surface areas (Rouquerol criteria) and geometric pore descriptors, side by side with the experimental isotherm.",
+  "version": "1.4.0",
+  "creators": [
+    {
+      "name": "Rousselin, Yoann",
+      "orcid": "0000-0002-6702-1303",
+      "affiliation": "Institut de Chimie Moléculaire de l'Université de Bourgogne (ICMUB, UMR 6302 CNRS), Université Bourgogne Europe, Dijon, France"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "crystallography",
+    "Mercury",
+    "CCDC",
+    "porosity",
+    "MOF",
+    "GCMC",
+    "RASPA3",
+    "BET",
+    "adsorption",
+    "Python"
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/yrousselin/mercury-raspa3-porosity",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
