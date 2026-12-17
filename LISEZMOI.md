@@ -1,5 +1,7 @@
 # RASPA3 Porosity Analyser pour Mercury
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333657.svg)](https://doi.org/10.5281/zenodo.25333657)
+
 *[English version: README.md](README.md)*
 
 Outil Python pour **Mercury** (CCDC) qui compare la porosité **mesurée** et **simulée** d'un matériau poreux (MOF, ZIF, COF…). Il prend la structure ouverte dans Mercury, lance des simulations d'adsorption de gaz avec **RASPA3**, calcule les surfaces BET et les descripteurs géométriques des pores, puis met le tout en regard de votre isotherme expérimentale.
@@ -101,6 +103,15 @@ python raspa3_mercury_porosity.py --help      # toutes les options
 - Les simulations peuvent durer plusieurs heures, selon la taille de la structure, le nombre de points et le nombre de cycles.
 - Les charpentes flexibles et la chimisorption ne sont pas modélisées.
 - Développé et utilisé sur macOS. Windows devrait fonctionner, mais n'a pas encore été testé complètement. Vos retours sont les bienvenus.
+
+
+## Comment citer
+
+Si vous utilisez cet outil dans vos travaux, merci de le citer :
+
+> Rousselin, Y. (2026). *RASPA3 Porosity Analyser for Mercury* (version 1.4.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25333657
+
+Ce DOI renvoie toujours vers la dernière version ; chaque version a aussi son propre DOI sur Zenodo. Le bouton **Cite this repository** de GitHub donne la même référence aux formats APA et BibTeX.
 
 ## Crédits et références
 

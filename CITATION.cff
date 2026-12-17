@@ -11,6 +11,11 @@ authors:
 version: "1.4.0"
 date-released: "2026-12-17"
 license: MIT
+doi: "10.5281/zenodo.25333657"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25333657"
+    description: "Concept DOI (all versions)"
 repository-code: "https://github.com/yrousselin/mercury-raspa3-porosity"
 keywords:
   - "crystallography"
